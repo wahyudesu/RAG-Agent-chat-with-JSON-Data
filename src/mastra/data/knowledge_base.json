@@ -1,0 +1,123 @@
+{
+  "name": "Wahyu Ikbal Maulana",
+  "birthDate": "2004-08-15",
+  "asal": "Surabaya",
+  "status": "mahasiswa",
+  "agama": "islam",
+  "tech_stack": [
+    "Figma",
+    "TypeScript",
+    "Nextjs",
+    "Git",
+    "Python",
+    "FastApi",
+    "Django",
+    "Tableau",
+    "PyTorch",
+    "R",
+    "HuggingFace",
+    "langchain",
+    "Tensorflow",
+    "PostgreSQL",
+    "hono",
+    "Grafana",
+    "D3js",
+    "Pydantic",
+    "OpenAI",
+    "Expo",
+    "PowerBi",
+    "Cloudflare workers"
+  ],
+  "role_yang_diinginkan": [
+    "data scientist",
+    "web developer",
+    "ui ux designer",
+    "ai engineer"
+  ],
+  "preferences": {
+    "hobby": [
+      "Menggambar",
+      "Menulis",
+      "Bermain",
+      "Membaca"
+    ],
+    "played game": [
+      "mobile legends",
+      "valorant"
+    ],
+    "karakter": "Kreatif dan analytis",
+    "kepribadian": "Introvert",
+    "interest": "teknologi, art, "
+  },
+  "summary": "Results-oriented data scientist with 2+ years of experience in Python, R, and Machine learning. Proficient in deploying AI models and collaborating on web application integration. Passionate about applying data-driven solutions to real-world problems. Actively engaged in the academic community, participating in various competitions and projects to enhance technical skills and teamwork abilities.",
+  "professional_experience": [
+    {
+      "role": "Data Analyst Staff",
+      "company": "Kanotaria",
+      "duration": "July 2024 – Present",
+      "responsibilities": [
+        "Processed and analyzed datasets to create comprehensive company reports, leading to improved decision-making.",
+        "Created a visualization dashboard that contributed to a improvement in cross-team efficiency and overall productivity."
+      ]
+    },
+    {
+      "role": "AI Staff Division",
+      "company": "JANAKA Community",
+      "duration": "February 2024 – Present",
+      "responsibilities": [
+        "Develop and implement innovative AI projects to enhance community engagement and productivity.",
+        "Manage projects community, overseeing timelines, resources, and division communication."
+      ]
+    },
+    {
+      "role": "AI Mentorship",
+      "company": "KORIKA ID",
+      "duration": "February 2024 – April 2024",
+      "responsibilities": [
+        "Developed a Generative AI model utilizing multiple large language models.",
+        "Collaborated with a team of 5 members to build and refine the AI project.",
+        "Conducted in-depth research on Large Language Models (LLMs) and Natural Language Processing (NLP) to understand their capabilities, limitations, and best practices for application in generative AI.",
+        "Created detailed Entity-Relationship Diagrams (ERDs) to visualize and document the data structure and relationships within the AI project."
+      ]
+    },
+    {
+      "role": "UI UX Designer",
+      "company": "E-CODE HIMIT",
+      "duration": "January 2024 – Present",
+      "responsibilities": [
+        "Design and improve the web UI for HIMA IT Dynamic Apps activities."
+      ]
+    },
+    {
+      "role": "Infographic Designer",
+      "company": "Freelance",
+      "duration": "August 2022 – December 2022",
+      "responsibilities": [
+        "Created infographics based on data to effectively communicate key information.",
+        "Utilized various design tools and software to produce high-quality infographics.",
+        "Applied best practices in data visualization to enhance clarity and impact of the infographic."
+      ]
+    }
+  ],
+  "organization_experience": [
+    {
+      "role": "Pemandu LKMM",
+      "institution": "Politeknik Elektronika Negeri Surabaya",
+      "duration": "August 2024 – Present",
+      "responsibilities": [
+        "Designed self-management training materials to support students' development skills.",
+        "Used strong public speaking skills to explain complex topics in an easy-to-understand way.",
+        "Organized and structured participant data for effective program planning and follow-up."
+      ]
+    },
+    {
+      "role": "PANITIA ITDS INSIGHT",
+      "institution": "Politeknik Elektronika Negeri Surabaya",
+      "duration": "August 2024",
+      "responsibilities": [
+        "Supported event logistics for 200+ participants by coordinating schedules.",
+        "Collaborated with cross-functional teams to maintain effective communication."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+    "projects": [
+    {
+      "title": "Chatbot Kelurahan Keputih",
+      "technologies": [
+        "Huggingface",
+        "Groq",
+        "LLM",
+        "Vector Database"
+      ],
+      "duration": "August 2024 – Present",
+      "details": [
+        "Engineered and optimized vector database for efficient data retrieval and storage.",
+        "Implemented and fine-tuned language models (LLMs) to enhance chatbot language understanding and generation.",
+        "Optimized embeddings to improve semantic search capabilities and response relevance."
+      ]
+    },
+    {
+      "title": "ARIMA Analysis Energy in Indonesia",
+      "technologies": [
+        "Python",
+        "Transformer",
+        "Vector database"
+      ],
+      "duration": "March 2024 – July 2024",
+      "details": [
+        "Implemented ARIMA modeling, including data preparation, model fitting, and forecasting.",
+        "Developed a detailed process flowchart poster to visually represent the ARIMA model workflow.",
+        "Authored a research paper and produced an explanatory video to illustrate the findings of the ARIMA model."
+      ]
+    },
+    {
+      "title": "Anime Recommendation System",
+      "technologies": [
+        "Python",
+        "Transformer",
+        "Vector database"
+      ],
+      "duration": "December 2023 – January 2024",
+      "details": [
+        "Worked collaboratively to develop an anime recommendation system.",
+        "Designed and implemented the website, ensuring a user-friendly interface with the recommendation engine.",
+        "Developed a machine learning model using collaborative filtering techniques to provide personalized anime suggestions."
+      ]
+    },
+    {
+      "title": "Telecom Churn Prediction",
+      "technologies": [
+        "Python",
+        "Flask",
+        "MongoDB Database"
+      ],
+      "duration": "December 2023",
+      "details": [
+        "Developed a machine learning model to predict customer churn in the telecommunications industry.",
+        "Optimized model hyperparameters to improve prediction accuracy and reduce false positives."
+      ]
+    },
+    {
+      "title": "Rock Scissor Paper Classification using CNN",
+      "technologies": [
+        "Python",
+        "CNN"
+      ],
+      "duration": "December 2022",
+      "details": [
+        "Developed and trained a Convolutional Neural Network (CNN) model for classifying Rock-Paper-Scissors gesture images.",
+        "Constructed and fine-tuned CNN architecture using TensorFlow/Keras libraries."
+      ]
+    },
+    {
+      "title": "Analytical Dashboard Using Deep Learning",
+      "technologies": [
+        "Tableau",
+        "Forecasting",
+        "Data collection and analysis"
+      ],
+      "duration": "August 2024 – September 2024",
+      "details": [
+        "Conducted comprehensive data collection from multiple agricultural sources, ensuring data quality and relevance.",
+        "Designed and implemented ETL (Extract, Transform, Load) processes to prepare data for advanced analytics.",
+        "Researched and applied data mining techniques to extract valuable information from agricultural report documents."
+      ]
+    }
+  ]
+
+}
